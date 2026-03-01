@@ -1,0 +1,284 @@
+/**
+ * Theme Name: Ikebana
+ * Description: Короткое описание темы
+ * Author: Kama
+ * Version: 1.0
+ */
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #976161;
+}
+
+/* ===== CONTAINER (ЕДИНЫЙ ДЛЯ ВСЕГО САЙТА) ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== HEADER ===== */
+.site-header {
+    background-color: #000;
+    padding: 20px 0;
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ===== LOGO ===== */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.custom-logo {
+    max-height: 60px;
+    width: auto;
+}
+
+.logo-text {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+/* ===== MENU ===== */
+.main-nav {
+    position: relative;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+/* ===== DROPDOWN ===== */
+.menu > li > .sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    background-color: #000;
+    min-width: 200px;
+    padding: 10px 0;
+    z-index: 999;
+}
+
+.menu > li.menu-item-has-children:hover > .sub-menu {
+    display: block;
+}
+
+.sub-menu li a {
+    display: block;
+    padding: 10px 15px;
+    color: #fff;
+}
+
+.sub-menu li a:hover {
+    background-color: #ffcc00;
+    color: #000;
+}
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+    min-height: 80vh;
+    padding: 120px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: url("images/electrician.jpg") center / cover no-repeat;
+    color: #fff;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(159, 104, 104, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 650px;
+    padding: 40px;
+    background: rgba(95, 56, 56, 0.35);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== PROMO ===== */
+.promo {
+    background-color: #ffcc00;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.promo h2 {
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #333;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    padding: 60px 0;
+    background-color: #fff;
+}
+
+.about .container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-text,
+.about-list {
+    flex: 1;
+}
+
+.about-list {
+    list-style: none;
+}
+
+.about-list li {
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.about-list li::before {
+    content: "▶";
+    position: absolute;
+    left: 0;
+    color: #ffcc00;
+}
+
+/* ===== SERVICES (главная) ===== */
+.services {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.service-item {
+    background-color: #ffcc00;
+    margin: 10px auto;
+    padding: 15px;
+    max-width: 400px;
+    font-weight: bold;
+}
+
+/* ===== PAGES ===== */
+.page {
+    padding-top: 0;
+    padding-bottom: 60px;
+}
+
+.page-title {
+    margin-bottom: 40px;
+}
+
+/* ===== SERVICES PAGE ===== */
+.page-services .container {
+    max-width: 1000px;
+}
+
+.services-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    max-width: 600px;
+}
+
+.services-list li {
+    background-color: #ffcc00;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.content-wrap {
+    display: flex;
+    gap: 30px;
+}
+
+.page-blog {
+    flex: 0 0 70%;
+}
+.content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.content {
+    width: 70%;
+}
+
+.sidebar {
+    width: 30%;
+}
+
